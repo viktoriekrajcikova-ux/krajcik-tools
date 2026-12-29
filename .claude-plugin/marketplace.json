@@ -1,0 +1,12 @@
+{
+  "name": "krajcik-tools",
+  "owner": { "name": "Viktorie Krajcikova" },
+  "description": "AI testing tools for Claude Code",
+  "plugins": [
+    {
+      "name": "qa",
+      "source": "./plugins/qa",
+      "description": "Ze zadání vytvoří testovací scénáře a otestuje podle nich web v prohlížeči"
+    }
+  ]
+}

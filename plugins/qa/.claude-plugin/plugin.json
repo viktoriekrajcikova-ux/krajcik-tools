@@ -1,6 +1,6 @@
 {
   "name": "qa",
-  "description": "Ze zadání vytvoří testovací scénáře",
-  "version": "0.1.0",
+  "description": "Ze zadání vytvoří testovací scénáře a otestuje podle nich web v prohlížeči, s vlastním dashboardem",
+  "version": "0.2.0",
   "author": { "name": "Viktorie Krajcikova" }
 }
